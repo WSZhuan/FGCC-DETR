@@ -1,0 +1,9 @@
+# # dataset path
+path: /home/ubuntu/stu_data/wszhuan_projects/datasets/HIT-UAV/hit-uav
+train: images/train
+val: images/val
+test: images/test
+
+
+nc : 5
+names :  ["Person", "Car", "Bicycle", "OtherVehicle", "DontCare"]

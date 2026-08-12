@@ -1,0 +1,6 @@
+path: /home/ubuntu/stu_data/wszhuan_projects/datasets/DIOR/YOLO
+train: images/train
+val: images/val
+test: images/test
+nc: 20
+names: ['Expressway-Service-area', 'Expressway-toll-station', 'airplane', 'airport', 'baseballfield', 'basketballcourt', 'bridge', 'chimney', 'dam', 'golffield', 'groundtrackfield', 'harbor', 'overpass', 'ship', 'stadium', 'storagetank', 'tenniscourt', 'trainstation', 'vehicle', 'windmill']

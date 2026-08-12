@@ -1,0 +1,12 @@
+path: /home/ubuntu/stu_data/wszhuan_projects/datasets/SeaDronesSee/YOLO
+
+train: images/train
+val: images/val
+
+nc: 5
+names:
+  0: swimmer
+  1: boat
+  2: jetski
+  3: life_saving_appliances
+  4: buoy

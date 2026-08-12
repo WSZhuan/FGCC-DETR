@@ -1,0 +1,11 @@
+# # dataset path
+path: /home/ubuntu/stu_data/wszhuan_projects/datasets/visdrone2019
+train: images/train
+val: images/val
+test: images/test
+
+
+nc : 10
+names : ['pedestrian','people','bicycle','car','van','truck','tricycle','awning-tricycle','bus','motor']
+
+

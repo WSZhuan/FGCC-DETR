@@ -34,6 +34,13 @@ python tools/get_COCO_metrice.py --anno_json ./dataset/visdrone_test.json --pred
 
 ## Citation
 If you find FGCC-DETR to be useful for your work, please consider citing our paper:
-```text
-
+```bibtex
+@article{wang2026fgcc,
+  author = {Wang, Suizhuan and Liu, Xiaozhang and Li, Xiulai and Gan, Wenbiao},
+  title = {Frequency Guidance: Rethinking Frequency Representation for UAV Object Detection},
+  journal = {SSRN},
+  year = {2026},
+  doi = {10.2139/ssrn.7268638},
+  url = {https://ssrn.com/abstract=7268638}
+}
 ```
